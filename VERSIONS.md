@@ -5,6 +5,17 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
 ```json
 {
   "schema": 1,
+  "builds": {
+    "android": {
+      "preview": {
+        "version": "0.1.1",
+        "versionCode": 2,
+        "builtAt": "2026-12-21T20:53:11Z",
+        "abi": "arm64-v8a",
+        "sha256": "7ef5aff344d6c8e71402f3ec847d2254e775e433a1b6e936d966980d432521f3"
+      }
+    }
+  },
   "web": {
     "source": "0.1.0",
     "staging": null,
@@ -35,9 +46,11 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
 | source | Versão declarada no código web |
 | testflight | Teste iOS |
 
-Um canal nulo ainda não tem versão confirmada. A prévia indica a versão de teste definida para a próxima distribuição direta. Sem link público, solicite o instalador à equipe.
+Um canal nulo ainda não tem versão confirmada. A prévia indica a versão de teste para distribuição direta. Sem link público, solicite o instalador à equipe.
 
 ## Publicação
+
+Atualize este arquivo a cada build concluída e a cada nova publicação, inclusive em teste e homologação. Em `builds`, registre a última compilação verificada de cada plataforma e canal, com versão, data UTC e identificador do artefato. Esse registro não exige atualização dos aparelhos. Os canais de distribuição na raiz do JSON indicam as versões disponíveis e determinam o bloqueio.
 
 Mantenha um único bloco JSON. Use códigos inteiros crescentes em cada canal Android. Em distribuição gradual, atualize o código somente quando a versão estiver acessível a todo o canal. Para corrigir uma publicação, distribua uma nova compilação com código superior.
 

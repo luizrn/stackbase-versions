@@ -11,11 +11,11 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
     },
     "android": {
       "preview": {
-        "version": "0.1.3",
-        "versionCode": 4,
-        "builtAt": "2026-12-22T03:23:59Z",
+        "version": "0.1.4",
+        "versionCode": 5,
+        "builtAt": "2026-12-22T15:43:52Z",
         "abi": "arm64-v8a",
-        "sha256": "6e90e0afd212df8c324407646148807a19fb6a437f6e732e346dfbd7c3c6939f"
+        "sha256": "8a1879ef89c21c5fec3138e02986c27efdbea01a2705cd934202aedfd039face"
       }
     }
   },

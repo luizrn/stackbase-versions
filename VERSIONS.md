@@ -7,7 +7,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "schema": 1,
   "builds": {
     "web": {
-      "production": { "version": "0.1.0", "commit": "05a5dce42843f5ab1bce7f68380d847a30dfcf8f", "builtAt": "2026-12-22T02:21:25Z" }
+      "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "builtAt": "2026-12-22T15:50:18Z" }
     },
     "android": {
       "preview": {
@@ -22,10 +22,10 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "web": {
     "source": "0.1.0",
     "staging": null,
-    "production": { "version": "0.1.0", "commit": "05a5dce42843f5ab1bce7f68380d847a30dfcf8f", "publishedAt": "2026-12-22T02:21:25Z" }
+    "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "publishedAt": "2026-12-22T15:50:18Z" }
   },
   "android": {
-    "preview": { "version": "0.1.3", "versionCode": 4, "url": null, "distribution": "Firebase App Distribution", "release": "61gcr9hq8vns8" },
+    "preview": { "version": "0.1.3", "versionCode": 4, "url": null, "distribution": "Firebase App Distribution", "release": "61gcr9hq8vns8", "available": { "version": "0.1.4", "versionCode": 5, "release": "47if7tlmh0qe8" } },
     "internal": null,
     "closed": null,
     "open": null,
@@ -54,6 +54,8 @@ Um canal nulo ainda não tem versão confirmada. A prévia indica a versão de t
 ## Publicação
 
 Atualize este arquivo a cada build concluída e a cada nova publicação, inclusive em teste e homologação. Em `builds`, registre a última compilação verificada de cada plataforma e canal, com versão, data UTC e identificador do artefato. Esse registro não exige atualização dos aparelhos. Os canais de distribuição na raiz do JSON indicam as versões disponíveis e determinam o bloqueio.
+
+O campo opcional `available` registra a prévia já distribuída quando a versão mínima permanece anterior.
 
 Mantenha um único bloco JSON. Use códigos inteiros crescentes em cada canal Android. Em distribuição gradual, atualize o código somente quando a versão estiver acessível a todo o canal. Para corrigir uma publicação, distribua uma nova compilação com código superior.
 

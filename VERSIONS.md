@@ -6,6 +6,9 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
 {
   "schema": 1,
   "builds": {
+    "web": {
+      "production": { "version": "0.1.0", "commit": "05a5dce42843f5ab1bce7f68380d847a30dfcf8f", "builtAt": "2026-12-22T02:21:25Z" }
+    },
     "android": {
       "preview": {
         "version": "0.1.1",
@@ -19,7 +22,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "web": {
     "source": "0.1.0",
     "staging": null,
-    "production": null
+    "production": { "version": "0.1.0", "commit": "05a5dce42843f5ab1bce7f68380d847a30dfcf8f", "publishedAt": "2026-12-22T02:21:25Z" }
   },
   "android": {
     "preview": { "version": "0.1.1", "versionCode": 2, "url": null, "distribution": "Firebase App Distribution", "release": "1ll4nd9k81b88" },

@@ -25,7 +25,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
     "production": { "version": "0.1.0", "commit": "05a5dce42843f5ab1bce7f68380d847a30dfcf8f", "publishedAt": "2026-12-22T02:21:25Z" }
   },
   "android": {
-    "preview": { "version": "0.1.2", "versionCode": 3, "url": null, "distribution": "Firebase App Distribution", "release": "6ipfc8ovt2970" },
+    "preview": { "version": "0.1.3", "versionCode": 4, "url": null, "distribution": "Firebase App Distribution", "release": "61gcr9hq8vns8" },
     "internal": null,
     "closed": null,
     "open": null,

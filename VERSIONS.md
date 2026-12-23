@@ -15,7 +15,14 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
         "versionCode": 5,
         "builtAt": "2026-12-22T15:43:52Z",
         "abi": "arm64-v8a",
-        "sha256": "8a1879ef89c21c5fec3138e02986c27efdbea01a2705cd934202aedfd039face"
+        "sha256": "8a1879ef89c21c5fec3138e02986c27efdbea01a2705cd934202aedfd039face",
+        "runnerValidation": {
+          "sourceRevision": "be9dd01ddcaaac67997c5718deb05ea9f82c65ad",
+          "builtAt": "2026-12-22T21:32:45Z",
+          "artifact": "stackbase-preview-be9dd01ddcaa-20261222T213245Z.apk",
+          "sha256": "571908341be9b9925fb7c7af71806443548097606b20e941bdbada8b34034185",
+          "status": "validated"
+        }
       }
     }
   },

@@ -10,6 +10,20 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
       "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "builtAt": "2026-12-22T15:50:18Z" }
     },
     "android": {
+      "previewBuild6": {
+        "version": "0.1.5",
+        "versionCode": 6,
+        "builtAt": "2026-12-28T23:42:57Z",
+        "abi": "arm64-v8a",
+        "sha256": "76e65716b50238d95b132826ad14cd5e740b2211aead96bd1359c3a02ad06842",
+        "runnerValidation": {
+          "status": "validated",
+          "packageName": "br.com.stackbase.mobile.preview",
+          "artifact": "stackbase-preview-build6.apk",
+          "sourceRevision": "c5e02ff"
+        },
+        "distribution": "pending-firebase-upload"
+      },
       "preview": {
         "version": "0.1.4",
         "versionCode": 5,

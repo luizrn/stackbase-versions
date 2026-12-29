@@ -53,6 +53,21 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
         },
         "distribution": "Firebase App Distribution",
         "release": "34u4q2q1vvct8"
+      },
+      "previewRebuild20261229_1541": {
+        "version": "0.1.5",
+        "versionCode": 6,
+        "builtAt": "2026-12-29T15:41:18Z",
+        "abi": "arm64-v8a",
+        "sha256": "ac9ba9a74b8148db1ad69b560ef12ed46746fe15d9db6c1262f7a20b6d226c7f",
+        "runnerValidation": {
+          "status": "validated",
+          "packageName": "br.com.stackbase.mobile.preview",
+          "artifact": "stackbase-preview-be9dd01ddcaa-20261229T154118Z.apk",
+          "sourceRevision": "be9dd01ddcaaac67997c5718deb05ea9f82c65ad"
+        },
+        "distribution": "Firebase App Distribution",
+        "release": "5f0idirfr6qg8"
       }
     }
   },
@@ -62,7 +77,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
     "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "publishedAt": "2026-12-22T15:50:18Z" }
   },
   "android": {
-    "preview": { "version": "0.1.5", "versionCode": 6, "url": "https://appdistribution.firebase.google.com/testerapps/1:516198446409:android:e9223182b7d7cc82689698/releases/34u4q2q1vvct8", "distribution": "Firebase App Distribution", "release": "34u4q2q1vvct8" },
+    "preview": { "version": "0.1.5", "versionCode": 6, "url": "https://appdistribution.firebase.google.com/testerapps/1:516198446409:android:e9223182b7d7cc82689698/releases/5f0idirfr6qg8", "distribution": "Firebase App Distribution", "release": "5f0idirfr6qg8" },
     "internal": null,
     "closed": null,
     "open": null,

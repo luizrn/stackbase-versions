@@ -7,7 +7,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "schema": 1,
   "builds": {
     "web": {
-      "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "builtAt": "2026-12-22T15:50:18Z" }
+      "production": { "version": "0.1.0", "commit": "ef145e7c981f881450c0c5d923583bcb9634705e", "builtAt": "2026-12-29T21:26:31Z" }
     },
     "android": {
       "previewBuild6": {
@@ -83,13 +83,27 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
         },
         "distribution": "Firebase App Distribution",
         "release": "5nduj0l351ifo"
+      },
+      "localPreview20261230_0337": {
+        "version": "0.1.5",
+        "versionCode": 6,
+        "builtAt": "2026-12-30T03:37:06Z",
+        "abi": "arm64-v8a",
+        "sha256": "807FBBEA23412D26E90260278E94BA29321AAE588E1852C063FEC3FED9CA5CCB",
+        "runnerValidation": {
+          "status": "built_locally",
+          "packageName": "br.com.stackbase.mobile.preview",
+          "artifact": "D:/z/android/app/build/outputs/apk/preview/app-preview.apk",
+          "sourceRevision": "working-tree"
+        },
+        "distribution": "local preview"
       }
     }
   },
   "web": {
     "source": "0.1.0",
     "staging": null,
-    "production": { "version": "0.1.0", "commit": "e41d2bc34d466849cae67c9f8fbf3464ad42b5fa", "publishedAt": "2026-12-22T15:50:18Z" }
+    "production": { "version": "0.1.0", "commit": "ef145e7c981f881450c0c5d923583bcb9634705e", "publishedAt": "2026-12-29T21:26:31Z" }
   },
   "android": {
     "preview": { "version": "0.1.5", "versionCode": 6, "url": "https://appdistribution.firebase.google.com/testerapps/1:516198446409:android:e9223182b7d7cc82689698/releases/5nduj0l351ifo", "distribution": "Firebase App Distribution", "release": "5nduj0l351ifo" },

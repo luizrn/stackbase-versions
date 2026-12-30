@@ -7,7 +7,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "schema": 1,
   "builds": {
     "web": {
-      "production": { "version": "0.1.0", "commit": "ef145e7c981f881450c0c5d923583bcb9634705e", "builtAt": "2026-12-29T21:26:31Z" }
+      "production": { "version": "0.1.0", "commit": "9386ec9f51901011b0b8c3b37b2a541034964e88", "builtAt": "2026-12-30T08:54:19Z", "artifact": "9386ec9f51901011b0b8c3b37b2a541034964e88" }
     },
     "android": {
       "previewBuild6": {
@@ -103,7 +103,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "web": {
     "source": "0.1.0",
     "staging": null,
-    "production": { "version": "0.1.0", "commit": "ef145e7c981f881450c0c5d923583bcb9634705e", "publishedAt": "2026-12-29T21:26:31Z" }
+    "production": { "version": "0.1.0", "commit": "9386ec9f51901011b0b8c3b37b2a541034964e88", "publishedAt": "2026-12-30T08:54:19Z" }
   },
   "android": {
     "preview": { "version": "0.1.5", "versionCode": 6, "url": "https://appdistribution.firebase.google.com/testerapps/1:516198446409:android:e9223182b7d7cc82689698/releases/5nduj0l351ifo", "distribution": "Firebase App Distribution", "release": "5nduj0l351ifo" },

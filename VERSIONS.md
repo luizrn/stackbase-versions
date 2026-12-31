@@ -9,7 +9,8 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
     "web": {
       "build20261230_0907": { "version": "0.1.0", "commit": "f5813cde32eb676ea7bf90dbcb0ff6ef1a7fd1cc", "builtAt": "2026-12-30T09:07:18Z", "artifact": "f5813cde32eb676ea7bf90dbcb0ff6ef1a7fd1cc" },
       "build20261230_0949": { "version": "0.1.0", "commit": "dbb3f2d6709ba52092d568d9808192bd2680f15f", "builtAt": "2026-12-30T09:49:09Z", "artifact": "dbb3f2d6709ba52092d568d9808192bd2680f15f" },
-      "production": { "version": "0.1.0", "commit": "3f39f1f0f324dfb70e7a57a1fbb517ff5270e3f5", "builtAt": "2026-12-30T09:57:08Z", "artifact": "3f39f1f0f324dfb70e7a57a1fbb517ff5270e3f5" }
+      "build20261231_1257": { "version": "0.1.0", "commit": "11da94899e62be0b777ed982c38f0fc15b01fccf", "builtAt": "2026-12-31T12:57:39Z", "artifact": "11da94899e62be0b777ed982c38f0fc15b01fccf" },
+      "production": { "version": "0.1.0", "commit": "11da94899e62be0b777ed982c38f0fc15b01fccf", "builtAt": "2026-12-31T12:57:39Z", "artifact": "11da94899e62be0b777ed982c38f0fc15b01fccf" }
     },
     "android": {
       "previewBuild6": {

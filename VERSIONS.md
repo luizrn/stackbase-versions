@@ -106,7 +106,7 @@ O aplicativo Android compara o código instalado com o código publicado no seu 
   "web": {
     "source": "0.1.0",
     "staging": null,
-    "production": { "version": "0.1.0", "commit": "3f39f1f0f324dfb70e7a57a1fbb517ff5270e3f5", "publishedAt": "2026-12-30T09:57:08Z" }
+    "production": { "version": "0.1.0", "commit": "11da94899e62be0b777ed982c38f0fc15b01fccf", "publishedAt": "2026-12-31T12:57:39Z" }
   },
   "android": {
     "preview": { "version": "0.1.5", "versionCode": 6, "url": "https://appdistribution.firebase.google.com/testerapps/1:516198446409:android:e9223182b7d7cc82689698/releases/5nduj0l351ifo", "distribution": "Firebase App Distribution", "release": "5nduj0l351ifo" },
